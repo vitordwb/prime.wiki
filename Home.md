@@ -1,5 +1,4 @@
 ### Projeto de Automação e Controle com ESP32
----
 
 #### Visão Geral
 
